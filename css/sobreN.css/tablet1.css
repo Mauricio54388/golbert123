@@ -1,0 +1,104 @@
+/* --- Estilos para tablet --- */
+@media (min-width: 768px) and (max-width: 1024px) {
+  body {
+    font-size: 1.1rem;
+  }
+
+  section {
+    padding: 2rem;
+    text-align: center;
+  }
+
+  /* Ajuste sección INICIO con degradado y centrado de imagen */
+  #inicio {
+    background: linear-gradient(207.8deg, #0F3B56 16.69%, #D9A019 100%);
+    padding: 3rem 2rem;
+    color: #000;
+  }
+
+  #inicio img {
+    display: block;
+    max-width: 300px;
+    height: auto;
+    margin: 0 auto 1.5rem;
+    border-radius: 10px;
+  }
+
+  .btn-principal {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #f7931a;
+    padding: 0.75rem 1.5rem;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    margin-top: 1rem;
+  }
+
+  .btn-principal:hover {
+    background-color: #d67f13;
+    color: #fff;
+  }
+
+  /* Diseño mejorado para imágenes del equipo en tabletas */
+  .imagenes-equipo {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    padding: 1rem;
+  }
+
+  .imagenes-equipo img {
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease;
+  }
+
+  .imagenes-equipo img:hover {
+    transform: scale(1.03);
+  }
+
+  /* Contenedor horizontal para el texto especial */
+  .info-horizontal {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: nowrap;
+    padding: 1rem 0;
+  }
+
+  .info-horizontal > div {
+    flex: 1 1 auto;
+    text-align: center;
+    white-space: nowrap;
+    font-weight: 600;
+    color: #1b3557;
+  }
+
+  /* --- Nuevo apartado video para tablet --- */
+  .seccion-video {
+    padding: 2rem;
+    background-color: #f4f4f4;
+    text-align: center;
+  }
+
+  .seccion-video h2 {
+    color: #0F3B56;
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+  }
+
+  .seccion-video video {
+    width: 100%;
+    max-width: 700px; /* ancho más amplio en tablet */
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  }
+}

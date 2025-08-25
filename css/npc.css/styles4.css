@@ -1,0 +1,108 @@
+/* ----- Reset y estilos base ----- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(45deg,#D9A019, #0F3B56);
+  color: #1a202c;
+  padding: 20px;
+  line-height: 1.6;
+}
+
+/* ----- Contenedor general ----- */
+.container {
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  max-width: 960px;
+  margin: auto;
+}
+
+/* ----- Sección de texto ----- */
+.text-section {
+  padding: 30px 25px;
+}
+
+.text-section h2 {
+  color: #0a2540;
+  font-size: 1.75rem;
+  margin-bottom: 20px;
+  border-left: 4px solid #3182ce;
+  padding-left: 12px;
+}
+
+.text-section ul {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 20px;
+}
+
+.text-section li {
+  margin-bottom: 18px;
+  position: relative;
+  padding-left: 28px;
+}
+
+.text-section li::before {
+  content: "✔";
+  color: #3182ce;
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+  top: 2px;
+}
+
+.note {
+  font-style: italic;
+  background-color: #edf2f7;
+  padding: 15px;
+  border-left: 4px solid #63b3ed;
+  border-radius: 6px;
+  color: #2d3748;
+}
+
+/* ----- Sección del logo ----- */
+.logo-section {
+  background-color: #f7fafc;
+  padding: 20px;
+  text-align: center;
+  border-top: 1px solid #e2e8f0;
+}
+
+.logo-section img {
+  max-width: 180px;
+  height: auto;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+/* ----- Responsividad ----- */
+@media (min-width: 768px) {
+  .container {
+    flex-direction: row;
+  }
+
+  .text-section {
+    flex: 2;
+    padding: 40px;
+  }
+
+  .logo-section {
+    flex: 1;
+    border-top: none;
+    border-left: 1px solid #e2e8f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .logo-section img {
+    max-width: 200px;
+  }
+}

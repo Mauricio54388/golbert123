@@ -1,0 +1,145 @@
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+  body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: #fff;
+  }
+
+section {
+  width: 100vw;
+  max-width: 100vw;
+  padding: 3rem 2rem;
+  margin: 0;
+  text-align: center;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+  /* Sección INICIO */
+  #inicio {
+    background-color: #D9A019;
+    color: #fff;
+    padding: 3rem 2rem;
+  }
+
+  #inicio img {
+    max-width: 300px;
+    height: 200%;
+    border-radius: 12px;
+    margin-bottom: 1.5rem;
+  }
+
+  .btn-contacto {
+    display: inline-block;
+    background-color: #0F3B56;
+    color: #D9A019;
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    margin-top: 1rem;
+  }
+
+  .btn-contacto:hover {
+    background-color: #D9A019;
+    color: #fff;
+  }
+
+  /* SERVICIOS EN HORIZONTAL */
+  #servicios h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+  }
+
+  #servicios div {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    margin-top: 2rem;
+  }
+
+  #servicios article {
+    background-color: #f0f0f0;
+    padding: 1.5rem;
+    border-radius: 10px;
+    width: 40%;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    transition: transform 0.3s;
+  }
+
+  #servicios article:hover {
+    transform: translateY(-5px);
+  }
+
+  #servicios h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+  }
+
+  /* Sección Producto Principal */
+  .main-product-detail {
+    background-color: #fafafa;
+    padding: 3rem 1rem;
+    text-align: center;
+  }
+
+  .product-detail--title h2 {
+    font-size: 1.8rem;
+    color: #222;
+    margin-bottom: 0.5rem;
+  }
+
+  .product-detail--title p {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 2rem;
+  }
+
+   .product-cards--container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    max-width: 900px;
+    margin: 0 auto;
+    justify-items: center;
+  }
+
+  .product-detail--card {
+    background-color: #ffffff;
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    width: 100%;
+    max-width: 360px;
+  }
+
+  .product--card-title {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #D9A019;
+    margin-top: 0.5rem;
+  }
+
+  .product--card-body {
+    font-size: 1rem;
+    color: #444;
+    line-height: 1.5;
+    margin-top: 0.5rem;
+  }
+
+  .product-detail--card span {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-bottom: 0.8rem;
+  }
+}

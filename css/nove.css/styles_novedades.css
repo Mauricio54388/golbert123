@@ -1,0 +1,119 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  color: #000;
+  line-height: 1.4;
+}
+
+/* ==== HOME (inicio) ==== */
+#inicio {
+  background: linear-gradient(207.8deg, #0F3B56 16.69%, #D9A019 100%);
+  text-align: center;
+  padding: 1.5rem 1rem;
+  background-color: #fff;
+}
+
+#inicio img {
+  max-width: 150px;
+  margin-bottom: 1rem;
+}
+
+#inicio h3 {
+  font-size: 1rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+  color: #000;
+  line-height: 1.4;
+}
+
+.btn-contacto {
+  display: inline-block;
+  padding: 0.7rem 1.2rem;
+  background-color: #0F3B56;
+  color: #D9A019;
+  font-size: 0.95rem;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+}
+
+.btn-contacto:hover {
+  background-color: #0F3B56;
+}
+
+/* ==== NOVEDADES ==== */
+main {
+  padding: 1rem;
+}
+
+.novedad {
+  background-color: #fff;
+  border-left: 5px solid #0F3B56;
+  margin-bottom: 1rem;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+}
+
+.novedad-img {
+  width: 100%;
+  border-radius: 6px;
+  margin-bottom: 0.8rem;
+}
+
+.contenido-novedad h2 {
+  font-size: 1.1rem;
+  margin-bottom: 0.4rem;
+  color: #2c3e50;
+}
+
+.contenido-novedad p {
+  font-size: 0.95rem;
+  margin: 0.3rem 0;
+}
+
+/* ==== FOOTER ==== */
+footer {
+  background-color: #0F3B56;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.85rem;
+}
+
+footer h2 {
+  font-size: 1rem;
+  margin: 1rem 0 0.5rem;
+  color: #fff;
+}
+
+footer p {
+  margin: 0.3rem 0;
+  font-size: 0.85rem;
+}
+
+/* ==== REDES SOCIALES ==== */
+.social-icons {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.social-icons a svg {
+  transition: transform 0.2s ease;
+}
+
+.social-icons a:hover svg {
+  transform: scale(1.1);
+}

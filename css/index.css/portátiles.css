@@ -1,0 +1,185 @@
+@media screen and (min-width: 1025px) {
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: #f9f9f9;
+  }
+
+  /* Botón Contact Us */
+  #inicio a.btn-contacto {
+    max-width: 200px;
+    padding: 0.8rem 2rem;
+    display: inline-block;
+    font-weight: bold;
+    font-size: 0.95rem;
+    background-color: #043e5f;
+    color: #f7b737;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    text-align: center;
+    cursor: pointer;
+    margin: 2rem auto;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+  }
+
+  #inicio a.btn-contacto:hover {
+    background-color: #025177;
+  }
+
+  /* Contenedor inicio */
+  #inicio {
+    width: 100%;
+    padding: 4rem 0;
+    margin: 0;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #inicio > * {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  /* Secciones */
+  section {
+    width: 100%;
+    padding: 4rem 0;
+    margin: 0;
+    text-align: center;
+  }
+
+  /* Servicios */
+  #servicios div {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 3rem;
+  }
+
+  #servicios article {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 14px;
+    width: 30%;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  #servicios article:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 14px 28px rgba(0,0,0,0.15);
+  }
+
+  #servicios h2 {
+    font-size: 2.4rem;
+    margin-bottom: 1.5rem;
+  }
+
+  #servicios h3 {
+    font-size: 1.4rem;
+    margin-bottom: 0.75rem;
+  }
+
+  #servicios a button {
+    margin-top: 3rem;
+    max-width: 300px;
+    padding: 0.8rem 2rem;
+    font-weight: bold;
+    font-size: 0.95rem;
+    background-color: #043e5f;
+    color: #f7b737;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+
+  #servicios a button:hover {
+    background-color: #025177;
+  }
+
+  /* Productos */
+  .main-product-detail {
+    background-color: #fafafa;
+    padding: 4rem 2rem;
+    text-align: center;
+  }
+
+  .product-detail--title h2 {
+    font-size: 2rem;
+    color: #222;
+    margin-bottom: 0.5rem;
+  }
+
+  .product-detail--title p {
+    font-size: 1.1rem;
+    color: #555;
+    margin-bottom: 2.5rem;
+  }
+
+  .product-cards--container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .product-detail--card {
+    background-color: #ffffff;
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    max-width: 260px;
+    width: 100%;
+  }
+
+  .product--card-title {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #D9A019;
+    margin-top: 0.5rem;
+  }
+
+  .product--card-body {
+    font-size: 1rem;
+    color: #444;
+    line-height: 1.5;
+    margin-top: 0.5rem;
+  }
+
+  .product-detail--card span {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-bottom: 0.8rem;
+  }
+
+  /* Footer */
+  footer {
+    width: 100%;
+    padding: 2rem 1rem;
+    background-color: #043b57;
+    color: white;
+    text-align: center;
+  }
+
+  footer h2,
+  footer p {
+    margin: 0.5rem 0;
+  }
+}

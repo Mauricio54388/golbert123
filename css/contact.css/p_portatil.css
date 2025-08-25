@@ -1,0 +1,62 @@
+/* ----- Estilos específicos para PC (escritorio) ----- */
+@media (min-width: 1025px) {
+  .container {
+    flex-direction: row;
+    padding: 50px;
+    max-width: 1100px;
+  }
+
+  .text-section {
+    flex: 2;
+    padding: 40px 50px 40px 40px;
+  }
+
+  .text-section h2 {
+    font-size: 2.25rem;
+    margin-bottom: 25px;
+  }
+
+  .text-section li {
+    font-size: 1.15rem;
+    margin-bottom: 20px;
+  }
+
+  .note {
+    font-size: 1.05rem;
+    padding: 18px;
+  }
+
+  .logo-section {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-left: 1px solid #e2e8f0;
+    border-top: none;
+    padding: 40px;
+  }
+
+  .logo-section img {
+    max-width: 260px;
+    border: none;
+    outline: none;
+    display: block;
+  }
+
+  /* Enlaces sin borde azul */
+  a {
+    text-decoration: none;
+    outline: none;
+  }
+
+  a:focus,
+  a:active {
+    outline: none;
+  }
+
+  a img {
+    border: none;
+    outline: none;
+    display: block;
+  }
+}

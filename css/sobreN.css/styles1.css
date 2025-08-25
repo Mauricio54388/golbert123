@@ -1,0 +1,156 @@
+/* Estilos base para móviles */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #ffffff;
+  color: #0F3B56;
+}
+
+section {
+  padding: 1.5rem;
+  text-align: center;
+}
+
+h1, h2, h3 {
+  color: #000;
+}
+
+/* Inicio con degradado y centrado de imagen */
+#inicio {
+  background: linear-gradient(207.8deg, #0F3B56 16.69%, #D9A019 100%);
+  padding: 2rem 1.5rem;
+  color: #000;
+}
+
+.contenido-home img {
+  max-width: 60%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border-radius: 10px;
+}
+
+/* BOTÓN PRINCIPAL */
+a.btn-principal {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background-color: #0F3B56;
+  color: #D9A019;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+  transition: background 0.3s ease;
+}
+
+a.btn-principal:hover {
+  background-color: #082433;
+}
+
+/* CONTENEDOR DE BOTÓN CON FLECHAS */
+.boton-con-flechas {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px; /* espacio entre flechas y botón */
+  margin-top: 1.5rem;
+}
+
+.boton-con-flechas .flecha {
+  font-size: 1.5rem;
+  color: #0F3B56;
+  text-decoration: none;
+  font-weight: bold;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.boton-con-flechas .flecha:hover {
+  color: #D9A019;
+  transform: scale(1.2);
+}
+
+/* Imágenes del equipo centradas */
+.imagenes-equipo {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  margin: 1rem 0;
+}
+
+.imagenes-equipo img {
+  width: 200px;
+  max-width: 90%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+}
+
+.imagenes-equipo img:hover {
+  transform: scale(1.03);
+}
+
+/* Tarjetas de producto */
+.product-cards--container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.product-detail--card {
+  background-color: #f4f4f4;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.product-detail--card h3 {
+  margin: 0.5rem 0;
+  color: #1b3557;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #0F3B56;
+  color: white;
+  font-size: 0.9rem;
+  margin-top: 2rem;
+}
+
+footer p,
+footer h2 {
+  color: #ffffff;
+}
+
+/* Iconos */
+.icon {
+  display: block;
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  color: #D9A019;
+}
+
+/* Nuevo apartado para el video */
+.seccion-video {
+  padding: 1.5rem;
+  background-color: #f4f4f4;
+  text-align: center;
+}
+
+.seccion-video h2 {
+  color: #0F3B56;
+  margin-bottom: 1rem;
+}
+
+.seccion-video video {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
