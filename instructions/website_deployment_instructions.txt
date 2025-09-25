@@ -1,0 +1,119 @@
+PREPARE YOUR PROJECT
+
+Make sure all your website files (HTML, CSS, JS, images, etc.) are inside one main folder.
+
+The main page must be named "index.html".
+
+Ensure your project is correctly uploaded to GitHub and working locally.
+
+DOWNLOAD YOUR PROJECT FROM GITHUB
+
+Option A: Download ZIP
+
+Go to your GitHub repository.
+
+Click the green "Code" button.
+
+Select "Download ZIP" and extract it on your computer.
+
+Option B: Clone the repository (recommended)
+
+Open a terminal and run:
+git clone https://github.com/your-username/your-repo-name.git
+
+Replace "your-username" and "your-repo-name" with your real GitHub info.
+
+LOGIN TO HOSTINGER
+
+Go to https://www.hostinger.com
+ and log in.
+
+Open "hPanel" (the control panel).
+
+Go to "Websites" and select your site, or click "Add Website".
+
+UPLOAD YOUR WEBSITE FILES
+
+Option A: Use File Manager
+
+In hPanel, go to "Files" -> "File Manager".
+
+Open the folder "public_html".
+
+Click "Upload" and select all your project files (or upload the ZIP and extract it).
+
+Make sure the file "index.html" is inside "public_html".
+
+Option B: Use FTP (advanced)
+
+Go to "FTP Accounts" in hPanel and copy your FTP credentials.
+
+Open FileZilla or another FTP client.
+
+Connect using your FTP details.
+
+Drag and drop your project files into the "public_html" directory.
+
+CONNECT A DOMAIN (OPTIONAL)
+
+If you have a domain, go to "Domains" -> "Manage" in hPanel and link it to your hosting.
+
+If not, you can use a free subdomain or purchase a new one.
+
+CREATE AND CONFIGURE THE DATABASE
+
+Go to "Databases" -> "MySQL Databases" in hPanel.
+
+Create a new database, a database user, and a password.
+
+Save the following information:
+
+Database Name
+
+Database User
+
+Password
+
+Host (usually "localhost")
+
+Go to "phpMyAdmin" (in the same section) and click "Enter phpMyAdmin".
+
+There you can import your SQL file if you already have one, or create the necessary tables manually.
+
+CONNECT YOUR FORM TO THE DATABASE
+
+If your form uses PHP (recommended), open the PHP file that processes the form (e.g., "contact.php" or "form-handler.php").
+
+Inside that file, update the database connection code with the credentials you created in step 6:
+
+Example:
+
+<?php $servername = "localhost"; $username = "your_database_user"; $password = "your_password"; $dbname = "your_database_name"; $conn = new mysqli($servername, $username, $password, $dbname); if ($conn->connect_error) { die("Connection failed: " . $conn->connect_error); } $name = $_POST['name']; $email = $_POST['email']; $message = $_POST['message']; $sql = "INSERT INTO contact_form (name, email, message) VALUES ('$name', '$email', '$message')"; if ($conn->query($sql) === TRUE) { echo "Message sent successfully!"; } else { echo "Error: " . $sql . "<br>" . $conn->error; } $conn->close(); ?>
+
+Make sure the table name ("contact_form") matches the one you created in phpMyAdmin.
+
+Ensure your HTML form’s "action" attribute points to the PHP file (e.g., <form action="contact.php" method="POST">).
+
+TEST THE FORM
+
+Go to your website and fill out the contact form.
+
+Check phpMyAdmin -> the "contact_form" table to verify if the information was stored correctly.
+
+If it doesn’t work, review:
+
+Database name, user, password, and host.
+
+File paths and permissions.
+
+PHP version compatibility (Hostinger supports PHP 7.4+).
+
+FINAL TIPS
+
+Always upload updated files to the "public_html" folder.
+
+Make sure "index.html" is in the root of "public_html".
+
+Every time you make changes on GitHub, you must upload the updated files to Hostinger again.
+
+Never store sensitive database credentials in public repositories.

@@ -1,0 +1,97 @@
+INSTRUCTIONS TO PUBLISH A WORDPRESS WEBSITE ON HOSTINGER + ENABLE CONTACT FORM AND DATABASE
+
+INSTALL WORDPRESS ON HOSTINGER
+
+Log in to your Hostinger account: https://www.hostinger.com
+
+Go to hPanel.
+
+Click “Websites” → “Add Website” (or select an existing one).
+
+Under “Auto Installer”, choose WordPress.
+
+Enter your website title, admin username, password, and email.
+
+Click “Install”.
+
+After installation, your WordPress website will be available at:
+https://yourdomain.com/wp-admin
+
+CONNECT A DOMAIN (OPTIONAL)
+
+If you own a domain, go to “Domains” → “Manage” in hPanel and link it to your hosting plan.
+
+If not, Hostinger will give you a temporary free domain.
+
+LOGIN TO THE WORDPRESS DASHBOARD
+
+Visit: https://yourdomain.com/wp-admin
+
+Log in using the admin credentials you created during installation.
+
+You will now see the WordPress dashboard (admin panel).
+
+INSTALL A THEME AND IMPORT YOUR WEBSITE DESIGN
+
+Go to Appearance → Themes → Add New.
+
+Choose a free theme from WordPress or upload your custom theme as a .zip file.
+
+Click “Activate” to apply it.
+
+If your project was exported from a local environment or builder:
+
+Go to Tools → Import and upload the WordPress export file.
+
+Make sure all your pages and media are imported correctly.
+
+INSTALL A CONTACT FORM PLUGIN
+
+INSTRUCTIONS TO PUBLISH A WORDPRESS WEBSITE ON HOSTINGER + ENABLE CONTACT FORM AND DATABASE
+
+INSTALL WORDPRESS ON HOSTINGER
+
+Log in to your Hostinger account: https://www.hostinger.com
+
+Go to hPanel.
+
+Click “Websites” → “Add Website” (or select an existing one).
+
+Under “Auto Installer”, choose WordPress.
+
+Enter your website title, admin username, password, and email.
+
+Click “Install”.
+
+After installation, your WordPress website will be available at:
+https://yourdomain.com/wp-admin
+
+CONNECT A DOMAIN (OPTIONAL)
+
+If you own a domain, go to “Domains” → “Manage” in hPanel and link it to your hosting plan.
+
+If not, Hostinger will give you a temporary free domain.
+
+LOGIN TO THE WORDPRESS DASHBOARD
+
+Visit: https://yourdomain.com/wp-admin
+
+Log in using the admin credentials you created during installation.
+
+You will now see the WordPress dashboard (admin panel).
+
+INSTALL A THEME AND IMPORT YOUR WEBSITE DESIGN
+
+Go to Appearance → Themes → Add New.
+
+Choose a free theme from WordPress or upload your custom theme as a .zip file.
+
+Click “Activate” to apply it.
+
+If your project was exported from a local environment or builder:
+
+Go to Tools → Import and upload the WordPress export file.
+
+Make sure all your pages and media are imported correctly.
+
+INSTALL A CONTACT FORM PLUGIN
